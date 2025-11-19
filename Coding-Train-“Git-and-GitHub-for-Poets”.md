@@ -1,4 +1,3 @@
-# Full Text-Based Content Plan: “Git and GitHub for Poets”  
 Everything you need to learn Git & GitHub without watching a single video  
 (Based exactly on Daniel Shiffman’s 2016 Coding Train playlist – still 100% accurate in 2025)
 
